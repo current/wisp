@@ -19,7 +19,51 @@
 <link rel="icon" href="assets/icon-64.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="assets/icon-256.png">
 <link rel="preload" as="image" href="assets/overview-1280.webp" imagesrcset="assets/overview-1280.webp 1280w, assets/overview-2400.webp 2400w" imagesizes="(min-width: 1260px) 1180px, 92vw" fetchpriority="high">
+<meta name="author" content="Christopher Dahl">
+<meta name="twitter:creator" content="@christopherdahl">
 <link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://wisp-mac.com/#app",
+      "name": "Wisp",
+      "url": "https://wisp-mac.com",
+      "description": "Wisp is a free, open-source system monitor for macOS that groups processes by app. See which apps use your CPU, memory, power, disk and network, from the menu bar or a full window.",
+      "image": "https://wisp-mac.com/assets/icon-512.png",
+      "operatingSystem": "macOS",
+      "applicationCategory": "UtilitiesApplication",
+      "softwareRequirements": "macOS 15 or later on Apple silicon",
+      "downloadUrl": "https://github.com/current/wisp/releases/latest",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "sameAs": ["https://github.com/current/wisp"],
+      "author": { "@id": "https://christopherdahl.com/#person", "name": "Christopher Dahl", "url": "https://christopherdahl.com" },
+      "creator": { "@id": "https://christopherdahl.com/#person", "name": "Christopher Dahl", "url": "https://christopherdahl.com" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://christopherdahl.com/#person",
+      "name": "Christopher Dahl",
+      "url": "https://christopherdahl.com",
+      "description": "Christopher Dahl is a software engineer and founder of Hitogai in Minneapolis. He studies international business and computer science at the University of Minnesota.",
+      "sameAs": [
+        "https://x.com/christopherdahl",
+        "https://www.linkedin.com/in/c-dahl/",
+        "https://github.com/current",
+        "https://www.hitogai.com/about",
+        "https://www.crunchbase.com/person/christopher-dahl-be90",
+        "https://wellfound.com/u/christopher-dahl",
+        "https://www.producthunt.com/@christopherdahl",
+        "https://dev.to/christopherdahl"
+      ]
+    }
+  ]
+}
+</script>
 <script>
   // Decide the layout before first paint: pinned tour only with room and motion allowed.
   (function () {
@@ -193,7 +237,7 @@
 
 <footer class="footer">
   <div class="wrap fine">
-    <span>Wisp · MIT License</span>
+    <span>Wisp · MIT License · Made by <a href="https://christopherdahl.com/about">Christopher Dahl</a></span>
     <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
   </div>
 </footer>

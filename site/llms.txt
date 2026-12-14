@@ -1,0 +1,27 @@
+# Wisp
+
+> Wisp is a free, open-source system monitor for macOS that groups processes by app. It shows which apps use your CPU, memory, GPU, power, disk and network, from the menu bar or a full window. Wisp is made by Christopher Dahl.
+
+Wisp needs macOS 15 or later on Apple silicon. It is MIT licensed.
+
+## Links
+
+- [Website](https://wisp-mac.com)
+- [Download](https://github.com/current/wisp/releases/latest): the latest release on GitHub. With Homebrew: `brew install --cask current/tap/wisp`
+- [Source code](https://github.com/current/wisp)
+- [Privacy](https://wisp-mac.com/privacy.html)
+- [Terms](https://wisp-mac.com/terms.html)
+
+## What it does
+
+- Groups an app's processes into one row with its CPU, memory, GPU, power, disk and network use, and splits that between windows, extensions and helpers.
+- Why Is It Slow? checks memory pressure, swap, CPU use per app, Spotlight indexing and dev servers left running. `wisp why` runs the same check in a terminal.
+- Storage splits the disk into apps, developer folders, documents and System Data. Clean Up lists caches, logs, old installers and developer files that can go.
+- `wisp mcp` is an MCP server, so an AI assistant can ask what is running on the Mac.
+
+## Author
+
+- [Christopher Dahl](https://christopherdahl.com/about): Christopher Dahl is a software engineer and founder of Hitogai in Minneapolis. He studies international business and computer science at the University of Minnesota.
+- X: https://x.com/christopherdahl
+- GitHub: https://github.com/current
+- LinkedIn: https://www.linkedin.com/in/c-dahl/

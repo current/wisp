@@ -7,6 +7,8 @@ processes are one row, with its CPU, memory, GPU, power, disk and network use,
 and you can open that row to see which windows, extensions and helpers the
 numbers come from.
 
+Made by [Christopher Dahl](https://christopherdahl.com/about).
+
 [wisp-mac.com](https://wisp-mac.com) · [Changelog](CHANGELOG.md) · [Performance](docs/performance.md) · [Privacy](https://wisp-mac.com/privacy.html)
 
 ```sh
